@@ -32,6 +32,7 @@ export async function savePainting(formData: FormData) {
     detail_image_url,
   };
 
+  let error: any;
   let finalSlug = slug;
 
   if (id === "new") {
