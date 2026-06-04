@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-handwriting: var(--font-handwriting), cursive;
+
+  --color-bg-primary: #0F1115;
+  --color-bg-secondary: #171A20;
+  --color-text-primary: #F5F2EB;
+  --color-text-secondary: #B8B2A8;
+  --color-accent-gold: #C9A96E;
+  --color-border-subtle: rgba(245, 242, 235, 0.08);
+  --color-success-green: #4A7C59;
+  --color-error-red: #8B3A3A;
+}
+
+/* Global Reset & Base Styling */
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0F1115;
+}
+
+body {
+  background-color: #0F1115;
+  color: #F5F2EB;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F1115;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 242, 235, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A96E;
+}
+
+/* Selection highlight styling */
+::selection {
+  background-color: rgba(201, 169, 110, 0.25);
+  color: #F5F2EB;
+}
+
+/* Base custom utilities */
+.ambient-glow {
+  position: relative;
+}
+
+.ambient-glow::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Image zoom transition */
+.image-zoom-container img {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.image-zoom-container:hover img {
+  transform: scale(1.05);
+}
+
+/* Form input focus styles */
+.luxury-input {
+  background-color: #171A20;
+  border: 1px solid rgba(245, 242, 235, 0.08);
+  color: #F5F2EB;
+  transition: all 0.3s ease;
+}
+
+.luxury-input:focus {
+  outline: none;
+  border-color: #C9A96E;
+  box-shadow: 0 0 0 1px rgba(201, 169, 110, 0.2);
+}
