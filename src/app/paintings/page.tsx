@@ -76,7 +76,7 @@ export default async function PaintingsGalleryPage({
                 style={{ animationDelay: `${i * 150}ms` }}
               >
                 <Link href={`/paintings/${painting.slug}`} className="block">
-                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-bg-secondary border border-border-subtle image-zoom-container cursor-none">
+                  <div className="relative aspect-[3/4] w-full overflow-hidden bg-bg-secondary border border-border-subtle image-zoom-container cursor-none">
                     <Image
                       src={painting.image_url}
                       alt={`Painting titled ${painting.title}`}

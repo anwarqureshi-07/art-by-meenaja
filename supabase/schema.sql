@@ -102,7 +102,7 @@ CREATE TRIGGER trigger_update_site_content_updated_at
 INSERT INTO site_content (key, value)
 VALUES 
 ('hero_headline', 'A collection of thoughts, stories and paintings.'),
-('hero_sub', 'Meenaja Morris'),
+('hero_sub', 'Meenaja Morri'),
 ('artist_bio', 'Words and thoughts shape us into the form we live as. If such simplicity is what life requires to be beautiful, then why do otherwise.'),
 ('global_thought', 'A random thought. A brush stroke. A story. That''s usually how it starts.'),
 ('collector_activity_override', '')

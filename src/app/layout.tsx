@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: "%s | Art By Meenaja",
     default: "Art By Meenaja — Thoughts. Stories. Paintings.",
   },
-  description: "A digital art journal and curated gallery built around thoughts, stories, interpretation, and paintings by artist Meenaja Morris.",
+  description: "A digital art journal and curated gallery built around thoughts, stories, interpretation, and paintings by artist Meenaja Morri.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   alternates: {
     canonical: "/",

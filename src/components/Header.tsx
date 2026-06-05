@@ -29,7 +29,7 @@ export default function Header() {
               href="/" 
               className="font-serif text-lg tracking-[0.2em] md:text-xl uppercase text-text-primary hover:text-accent-gold transition-colors duration-300"
             >
-              Meenaja Morris
+              Meenaja Morri
             </Link>
           </div>
 

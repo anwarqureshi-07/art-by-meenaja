@@ -53,7 +53,7 @@ export default function About() {
               transition={{ duration: 0.6 }}
               className="font-serif text-3xl font-light tracking-wide text-text-primary sm:text-4xl md:text-5xl"
             >
-              Meenaja Morris
+              Meenaja Morri
             </motion.h1>
             <motion.p 
               initial={{ opacity: 0 }}
@@ -78,7 +78,7 @@ export default function About() {
               >
                 <Image
                   src="/images/artist-portrait.jpg"
-                  alt="Portrait of artist Meenaja Morris"
+                  alt="Portrait of artist Meenaja Morri"
                   fill
                   className="object-cover filter grayscale contrast-105 transition-all duration-[2000ms] group-hover:scale-105 group-hover:grayscale-0 active:scale-105 active:grayscale-0"
                   priority
@@ -160,7 +160,7 @@ export default function About() {
                 className="pt-8 flex flex-col items-start"
               >
                 <p className="font-handwriting text-3xl text-accent-gold select-none">
-                  Meenaja Morris
+                  Meenaja Morri
                 </p>
               </motion.div>
 

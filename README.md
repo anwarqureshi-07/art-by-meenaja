@@ -9,7 +9,7 @@
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer)](https://www.framer.com/motion/)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 
-A beautifully crafted digital art journal and curated gallery built around the paintings, thoughts, and stories of **Meenaja Morris**. 
+A beautifully crafted digital art journal and curated gallery built around the paintings, thoughts, and stories of **Meenaja Morri**. 
 This is not a typical eCommerce site, but an interactive storytelling platform where each artwork is an invitation to explore emotions, reflections, and art collecting.
 
 </div>
@@ -89,5 +89,5 @@ The admin dashboard is protected via **Supabase Authentication**.
 
 ## 📝 License
 
-> All artwork, images, and stories are the exclusive property of **Meenaja Morris**. 
+> All artwork, images, and stories are the exclusive property of **Meenaja Morri**. 
 > Code is available for reference and deployment purposes.

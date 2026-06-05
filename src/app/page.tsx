@@ -37,12 +37,12 @@ export default async function Home() {
 
       <main className="flex-1 bg-bg-primary">
         {/* Section 1: Hero */}
-        <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden group">
+        <section className="relative flex h-[60vh] lg:h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden group">
           {/* Parallax Background image with overlay */}
           <div className="absolute inset-0 z-0 transition-transform duration-[10000ms] ease-out scale-105 group-hover:scale-110">
             <Image
               src="/images/hero-beach.jpg"
-              alt="Artist Meenaja Morris looking out at the twilight ocean"
+              alt="Artist Meenaja Morri looking out at the twilight ocean"
               fill
               priority
               className="object-cover object-center filter brightness-95"
@@ -56,7 +56,7 @@ export default async function Home() {
               A collection of thoughts, stories and paintings.
             </h1>
             <p className="mt-6 font-sans text-xs tracking-[0.25em] uppercase text-text-secondary animate-in fade-in duration-1000 delay-300 fill-mode-both">
-              Meenaja Morris
+              Meenaja Morri
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-500 fill-mode-both">
               <Link href="/paintings">
@@ -90,9 +90,9 @@ export default async function Home() {
               <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden bg-bg-primary border border-border-subtle group">
                 <Image
                   src="/images/artist-portrait.jpg"
-                  alt="Portrait of artist Meenaja Morris"
+                  alt="Portrait of artist Meenaja Morri"
                   fill
-                  className="object-cover filter grayscale contrast-105 transition-all duration-[2000ms] group-hover:scale-105 group-hover:grayscale-0"
+                  className="object-cover filter grayscale-0 lg:grayscale contrast-105 transition-all duration-[2000ms] group-hover:scale-105 group-hover:grayscale-0"
                 />
               </div>
 
@@ -106,7 +106,7 @@ export default async function Home() {
                 </blockquote>
                 <div className="pt-4">
                   <p className="font-handwriting text-3xl tracking-wider text-accent-gold select-none">
-                    Meenaja Morris
+                    Meenaja Morri
                   </p>
                 </div>
               </div>

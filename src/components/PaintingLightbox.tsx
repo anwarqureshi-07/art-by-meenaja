@@ -30,7 +30,7 @@ export default function PaintingLightbox({ imageUrl, title }: PaintingLightboxPr
 
         {/* Actual Painting Container */}
         <div 
-          className="relative z-10 aspect-[4/5] w-full overflow-hidden bg-bg-secondary border border-border-subtle group cursor-none shadow-2xl"
+          className="relative z-10 aspect-[3/4] w-full overflow-hidden bg-bg-secondary border border-border-subtle group cursor-none shadow-2xl"
           onClick={() => setIsOpen(true)}
         >
           <Image
